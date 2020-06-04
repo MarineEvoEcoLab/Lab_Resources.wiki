@@ -1,0 +1,11 @@
+## Welcome to the Puritz Lab of Marine Evolutionary Ecology Resources Wiki. Each page contains helpful information and links about important topics in our lab. Navigation is the panel on the right. 
+
+For information on how to set up and use an Online Lab Notebook use [this page](https://github.com/MarineEvoEcoLab/Lab_Resources/wiki/Electronic-Lab-Notebooks)
+
+For information on lab safety use [this page](https://github.com/MarineEvoEcoLab/Lab_Resources/wiki/Lab-Safety)
+
+For information about onboarding into our lab use [this page](https://github.com/MarineEvoEcoLab/Lab_Resources/wiki/Onboarding)
+
+For information on traveling with URI use [this page](https://github.com/MarineEvoEcoLab/Lab_Resources/wiki/Travel-Information)
+
+The lab calendar can be accessed [here](https://calendar.google.com/calendar/embed?src=770mhk4kbm5hqboqfijimqcfl4%40group.calendar.google.com&ctz=America%2FNew_York)
